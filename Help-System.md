@@ -1,6 +1,6 @@
 **Features**
 
-This provides 2 features to explains about parts of the program: a type file program read and 
+This provides 2 features to explains about parts of the program: a type file program read and a visual graphgical control panel.
 
 1. How to read EDG file
 
