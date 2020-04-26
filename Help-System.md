@@ -1,3 +1,5 @@
+**Features**
+
 This provides 2 features to explains about parts of the program: a type file program read and 
 
 1. How to read EDG file
